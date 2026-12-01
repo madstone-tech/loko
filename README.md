@@ -2,6 +2,16 @@
 
 > _A compiler for software architecture._
 
+> [!IMPORTANT]
+> **loko is now [ayida](https://github.com/madstone-tech/ayida).** Version 2.0.0 of ayida follows
+> loko 1.6.0, and loko gets no more releases. To move a project, follow
+> [Upgrading from loko 1.6 to ayida 2.0](https://github.com/madstone-tech/ayida/blob/main/docs/guides/upgrading-to-2.0.md).
+>
+> ```bash
+> brew uninstall --cask loko && brew install --cask madstone-tech/tap/ayida
+> go install github.com/madstone-tech/ayida/v2@latest
+> ```
+
 **loko** compiles a [C4 model](https://c4model.com/) architecture from HCL. You describe the
 architecture once, in `*.loko.hcl` files. Diagrams, markdown, a browsable site, graph queries, a
 machine-readable export and an MCP server for AI assistants are all projections of the compiled
